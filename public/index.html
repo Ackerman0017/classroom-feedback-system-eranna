@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classroom Feedback System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Classroom Feedback System</h1>
+    <p>Smart Feedback Management Platform</p>
+</header>
+
+<nav>
+    <button onclick="showSection('teacher')">Teacher Dashboard</button>
+    <button onclick="showSection('student')">Student Feedback</button>
+</nav>
+
+<main>
+
+    <!-- TEACHER DASHBOARD -->
+
+    <section id="teacher" class="container">
+
+        <h2>Teacher Dashboard</h2>
+
+        <div class="card">
+            <h3>Create Feedback Session</h3>
+
+            <form id="sessionForm">
+
+                <input type="text" id="teacherName"
+                    placeholder="Teacher Name" required>
+
+                <input type="text" id="subject"
+                    placeholder="Subject Name" required>
+
+                <button type="submit">Create Session</button>
+
+            </form>
+
+            <p id="sessionMessage"></p>
+        </div>
+
+        <div class="card">
+            <h3>Available Sessions</h3>
+            <div id="sessionsList">Loading sessions...</div>
+        </div>
+
+        <div class="card">
+            <h3>Feedback Analytics</h3>
+            <div id="analytics">
+                Select a session to view analytics.
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- STUDENT FEEDBACK -->
+
+    <section id="student" class="container hidden">
+
+        <h2>Student Feedback Form</h2>
+
+        <div class="card">
+
+            <form id="feedbackForm">
+
+                <input type="text" id="sessionId"
+                    placeholder="Enter Session ID" required>
+
+                <input type="text" id="studentName"
+                    placeholder="Your Name" required>
+
+                <label>Rate the teaching (1 to 5)</label>
+
+                <select id="rating" required>
+                    <option value="">Select Rating</option>
+                    <option value="1">1 - Poor</option>
+                    <option value="2">2 - Fair</option>
+                    <option value="3">3 - Good</option>
+                    <option value="4">4 - Very Good</option>
+                    <option value="5">5 - Excellent</option>
+                </select>
+
+                <textarea id="comment"
+                    placeholder="Write your feedback..."
+                    required></textarea>
+
+                <button type="submit">Submit Feedback</button>
+
+            </form>
+
+            <p id="feedbackMessage"></p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Classroom Feedback System | Developed as a learning project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
