@@ -97,3 +97,4 @@ app.get("/api/sessions/:id/feedback", (req, res) => {
 app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
 });
+app.use(express.static(path.join(__dirname, "public")));
